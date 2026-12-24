@@ -1,5 +1,5 @@
-### Hello there! 👋
+Hello there! 👋
 
 - 🎩 haataru, he/him
-- 💻 Low-level engineer: compilers, databases, kernels, networking.
-- 🧭 Get more info on [my site](https://xtc.su/)
+- 📐 Researcher & Systems Architect of [Rable](https://github.com) and [Entire](https://github.com).
+- 🔧 Contributing to Go, ClickHouse, Apache DataFusion, and VictoriaMetrics.
